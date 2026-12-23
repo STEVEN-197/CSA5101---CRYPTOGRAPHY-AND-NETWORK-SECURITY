@@ -11,7 +11,7 @@ gcc -std=c11 -Wall -Wextra -Wpedantic exp_01_caesar_cipher.c -o exp1
 
 Replace the source filename with the experiment you want to run; each program is compiled and executed separately. Interactive programs prompt for their text, keys, or parameters. Experiment 12 uses the plaintext and key from the question. Experiments 22 and 23 accept byte groups in binary.
 
-Experiments 19, 21, and 33 use OpenSSL and require its development headers and crypto library (`-lcrypto`). The other experiments have no OpenSSL dependency and can be copied into online C compilers such as GDB Online.
+Experiments 19, 21, 33, and 34 use OpenSSL and require its development headers and crypto library (`-lcrypto`). The other experiments have no OpenSSL dependency and can be copied into online C compilers such as GDB Online.
 
 ## Experiment index
 
