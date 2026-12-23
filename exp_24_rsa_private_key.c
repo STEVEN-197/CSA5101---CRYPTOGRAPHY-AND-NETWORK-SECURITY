@@ -4,8 +4,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <openssl/evp.h>
-#include <openssl/provider.h>
 
 static int mod(int a, int m) {
     int r = a % m;

@@ -4,8 +4,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <openssl/evp.h>
-#include <openssl/provider.h>
 
 static void read_line(const char *prompt, char *out, size_t size) {
     printf("%s", prompt);
